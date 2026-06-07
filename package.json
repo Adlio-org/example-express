@@ -8,7 +8,7 @@
     "start": "node dist/server.js"
   },
   "dependencies": {
-    "@nijipe/sdk": "latest",
+    "@nijipe/node": "latest",
     "express": "latest",
     "dotenv": "latest",
     "body-parser": "latest"

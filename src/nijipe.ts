@@ -1,4 +1,4 @@
-import { Nijipe } from '@nijipe/sdk';
+import { Nijipe } from '@nijipe/node';
 import dotenv from 'dotenv';
 
 dotenv.config();
